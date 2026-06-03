@@ -4,8 +4,6 @@ __pycache__/
 *.pyo
 
 # Environment files
-.env
-.env.local
 
 # Virtual environments
 venv/
@@ -16,3 +14,7 @@ node_modules/
 .next/
 dist/
 *.tsbuildinfo
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
